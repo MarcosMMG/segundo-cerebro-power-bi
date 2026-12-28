@@ -84,7 +84,17 @@ O notebook respondeu que as fontes tratam só de Power BI e não têm essa infor
 
 ## Materiais gerados
 
-Mapa mental criado no Estúdio:
+### Slides
+
+[Power BI para Iniciantes (PDF, 12 slides)](materiais/slides-power-bi-para-iniciantes.pdf)
+
+Os slides foram gerados por IA e, na revisão, apareceram três pontos a corrigir:
+
+- **Slide 6:** diz que o Power Query refaz a limpeza sozinho se a estrutura da planilha mudar. Ele repete as etapas quando chegam dados novos, mas renomear ou remover uma coluna pode causar erro.
+- **Slide 10, fórmula:** em DAX, texto usa aspas duplas. O certo seria `CALCULATE([Receita Total], Vendas[Canal] = "Online")`.
+- **Slide 10, explicação:** o `CALCULATE` não ignora todos os filtros de fora. Ele substitui o filtro da coluna indicada e mantém os demais.
+
+### Mapa mental
 
 ![Mapa mental](prints/07-mapa-mental.png)
 
